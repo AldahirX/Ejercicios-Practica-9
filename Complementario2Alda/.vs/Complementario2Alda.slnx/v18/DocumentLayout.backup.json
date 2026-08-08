@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Complementario2Alda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93A256D7-4106-D9A8-1D19-9145D17FC91C}|Complementario2Alda.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 9\\complementario2alda\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{93A256D7-4106-D9A8-1D19-9145D17FC91C}|Complementario2Alda.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A256D7-4106-D9A8-1D19-9145D17FC91C}|Complementario2Alda.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 9\\complementario2alda\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A256D7-4106-D9A8-1D19-9145D17FC91C}|Complementario2Alda.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Complementario2Alda\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Complementario2Alda\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T21:28:33.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Complementario2Alda\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Complementario2Alda\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-25T21:28:26.319Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

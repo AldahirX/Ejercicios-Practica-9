@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Ejercicio3Alda" mvid="3cf957d776ba4211b10de4da7ed499d1">
+  <java-to-managed>
+    <entry java-name="crc64cb3089360979eedd/MainActivity" managed-name="Ejercicio3Alda.MainActivity, Ejercicio3Alda" managed-type-token-id="33554442" />
+    <entry java-name="crc64cb3089360979eedd/MainApplication" managed-name="Ejercicio3Alda.MainApplication, Ejercicio3Alda" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64cb3089360979eedd/MainActivity" managed-name="Ejercicio3Alda.MainActivity, Ejercicio3Alda" managed-type-token-id="33554442" />
+    <entry java-name="crc64cb3089360979eedd/MainApplication" managed-name="Ejercicio3Alda.MainApplication, Ejercicio3Alda" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

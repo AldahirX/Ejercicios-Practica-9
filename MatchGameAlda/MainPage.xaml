@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MatchGameAlda.MainPage">
+
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#2B1055" Offset="0.0" />
+            <GradientStop Color="#7597DE" Offset="0.55" />
+            <GradientStop Color="#FF7EB3" Offset="1.0" />
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <Grid x:Name="RootGrid">
+
+        
+        <VerticalStackLayout x:Name="MenuView"
+                              IsVisible="True"
+                              Spacing="30"
+                              Padding="40"
+                              VerticalOptions="Center"
+                              HorizontalOptions="Center">
+
+            <Label Text="🐾"
+                   FontSize="64"
+                   HorizontalOptions="Center" />
+
+            <Label Text="MatchGame"
+                   FontSize="34"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center" />
+
+            <Label Text="Encuentra todas las parejas de animales"
+                   FontSize="16"
+                   TextColor="#F1E6FF"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center" />
+
+            <Border StrokeShape="RoundRectangle 20"
+                    Stroke="Transparent"
+                    BackgroundColor="#FF5D8F"
+                    HeightRequest="55"
+                    WidthRequest="220"
+                    HorizontalOptions="Center">
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnJugarTapped" />
+                </Border.GestureRecognizers>
+                <Label Text="▶  Jugar"
+                       FontSize="20"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalTextAlignment="Center"
+                       VerticalTextAlignment="Center" />
+            </Border>
+
+
+        </VerticalStackLayout>
+
+        
+        <VerticalStackLayout x:Name="GameView"
+                              IsVisible="False"
+                              Spacing="18"
+                              Padding="25"
+                              VerticalOptions="Center">
+
+            <Grid ColumnDefinitions="*,Auto">
+                <Label Text="MatchGame👻"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       VerticalOptions="Center" />
+
+                <Border Grid.Column="1"
+                        StrokeShape="RoundRectangle 12"
+                        Stroke="Transparent"
+                        BackgroundColor="#2B1055"
+                        Padding="12,6">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnMenuTapped" />
+                    </Border.GestureRecognizers>
+                    <Label Text="☰ Menú" TextColor="White" FontSize="14" />
+                </Border>
+            </Grid>
+
+            <Label x:Name="LabelIntentos"
+                   Text="Parejas encontradas: 0 / 8"
+                   FontSize="15"
+                   TextColor="#F1E6FF"
+                   HorizontalOptions="Center" />
+
+            <Grid x:Name="Grid1" RowSpacing="10" ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="80"/>
+                    <RowDefinition Height="80"/>
+                    <RowDefinition Height="80"/>
+                    <RowDefinition Height="80"/>
+                </Grid.RowDefinitions>
+
+                <Border Grid.Row="0" Grid.Column="0" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="0" Grid.Column="1" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="0" Grid.Column="2" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="0" Grid.Column="3" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="0" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="1" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="2" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="3" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="2" Grid.Column="0" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="2" Grid.Column="1" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="2" Grid.Column="2" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="2" Grid.Column="3" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="3" Grid.Column="0" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="3" Grid.Column="1" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="3" Grid.Column="2" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+                <Border Grid.Row="3" Grid.Column="3" StrokeShape="RoundRectangle 16" Stroke="Transparent" BackgroundColor="#3A2E6E">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardTapped"/>
+                    </Border.GestureRecognizers>
+                    <Label Text="❓" FontSize="32" TextColor="White" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </Border>
+
+            </Grid>
+
+        </VerticalStackLayout>
+
+    </Grid>
+
+</ContentPage>

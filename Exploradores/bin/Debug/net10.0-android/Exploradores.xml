@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Exploradores</name>
+    </assembly>
+    <members>
+        <member name="M:Exploradores.GeneradorSonido.SonidoAcierto">
+            <summary>
+            🎉 SONIDO DE ACIERTO - Melodía alegre y completa (500ms)
+            </summary>
+        </member>
+        <member name="M:Exploradores.GeneradorSonido.SonidoAciertoVibrato">
+            <summary>
+            😊 SONIDO DE ACIERTO 2 - Más alegre con vibrato (400ms)
+            </summary>
+        </member>
+        <member name="M:Exploradores.GeneradorSonido.SonidoFallo">
+            <summary>
+            ❌ SONIDO DE FALLO - Descendente con caída (500ms)
+            </summary>
+        </member>
+        <member name="M:Exploradores.GeneradorSonido.SonidoFalloResbalon">
+            <summary>
+            😅 SONIDO DE FALLO 2 - Efecto "resbalón" (500ms)
+            </summary>
+        </member>
+        <member name="M:Exploradores.GeneradorSonido.SonidoVictoria">
+            <summary>
+            🏆 SONIDO DE VICTORIA - Fanfarria completa (800ms)
+            </summary>
+        </member>
+        <member name="M:Exploradores.GeneradorSonido.SonidoSeleccion">
+            <summary>
+            🎯 SONIDO DE SELECCIÓN - Tono corto pero con cuerpo (150ms)
+            </summary>
+        </member>
+        <member name="M:Exploradores.JuegoPage.SeleccionarPreguntasAleatorias(System.Collections.Generic.List{Exploradores.Models.Pregunta},System.Int32)">
+            <summary>
+            Selecciona N preguntas aleatorias de la lista completa
+            </summary>
+        </member>
+        <member name="M:Exploradores.JuegoPage.ObtenerTodasLasPreguntas(System.String)">
+            <summary>
+            Obtiene TODAS las preguntas disponibles para cada materia
+            </summary>
+        </member>
+        <member name="T:Exploradores.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+    </members>
+</doc>

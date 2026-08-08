@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Complementario1Alda.MainPage">
+
+    <StackLayout Margin="20" Spacing="15" VerticalOptions="Center">
+
+        <Label Text="Ingresa 4 números:" FontSize="Medium"/>
+
+        <Entry x:Name="Num1" Placeholder="Número 1" Keyboard="Numeric" MaxLength="10"/>
+        <Entry x:Name="Num2" Placeholder="Número 2" Keyboard="Numeric" MaxLength="10"/>
+        <Entry x:Name="Num3" Placeholder="Número 3" Keyboard="Numeric" MaxLength="10"/>
+        <Entry x:Name="Num4" Placeholder="Número 4" Keyboard="Numeric" MaxLength="10"/>
+
+        <Button Text="Invertir" 
+                BackgroundColor="#4CAF50"
+                TextColor="White"
+                CornerRadius="10"
+                Clicked="OnInvertirClicked"/>
+
+        <Label x:Name="ResultLabel" 
+               Text="Resultado"
+               FontSize="Large"
+               TextColor="#333333"
+               HorizontalOptions="Center"/>
+    </StackLayout>
+
+</ContentPage>

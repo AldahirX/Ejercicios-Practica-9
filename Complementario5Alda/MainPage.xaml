@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Complementario5Alda.MainPage">
+
+    <StackLayout Margin="20" Spacing="25" VerticalOptions="Center">
+        <Label Text="CALCULO DEL RECTÁNGULO"
+               FontSize="Title"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="#F44336"/>
+
+        <Label Text="Ingresa los datos del rectángulo:" FontSize="Large"/>
+
+        <Entry x:Name="BaseInput" 
+               Placeholder="Base del rectángulo" 
+               Keyboard="Numeric" 
+               MaxLength="10"/>
+
+        <Entry x:Name="AlturaInput" 
+               Placeholder="Altura del rectángulo" 
+               Keyboard="Numeric" 
+               MaxLength="10"/>
+
+        <Button Text="Calcular" 
+                BackgroundColor="#F44336"
+                TextColor="White"
+                CornerRadius="10"
+                Clicked="OnCalcularClicked"/>
+
+        <Label x:Name="ResultLabel" 
+               Text="Resultado"
+               FontSize="Large"
+               TextColor="White"
+               HorizontalOptions="Center"/>
+
+        <Label x:Name="DetalleLabel" 
+               Text=""
+               FontSize="Large"
+               TextColor="Limegreen"
+               HorizontalOptions="Center"/>
+    </StackLayout>
+
+</ContentPage>

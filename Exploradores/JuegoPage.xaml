@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Exploradores.JuegoPage"
+             BackgroundColor="{StaticResource Pergamino}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22,20,22,30" Spacing="14">
+
+            <Label x:Name="MateriaLabel"
+                   FontAttributes="Bold"
+                   FontSize="24"
+                   HorizontalOptions="Center"
+                   TextColor="{StaticResource SelvaProfunda}" />
+
+           
+            <HorizontalStackLayout x:Name="SenderoLayout"
+                                    Spacing="6"
+                                    HorizontalOptions="Center" />
+
+            <Border StrokeShape="RoundRectangle 10"
+                    Stroke="Transparent"
+                    BackgroundColor="{StaticResource SelvaProfunda}"
+                    Padding="14,6"
+                    HorizontalOptions="Center">
+                <Label x:Name="PuntosLabel"
+                       FontAttributes="Bold"
+                       FontSize="15"
+                       TextColor="{StaticResource Pergamino}" />
+            </Border>
+
+            <Border x:Name="TarjetaPregunta"
+                    StrokeShape="RoundRectangle 22"
+                    Stroke="{StaticResource SelvaProfunda}"
+                    StrokeThickness="2"
+                    StrokeDashArray="6,4"
+                    BackgroundColor="White"
+                    Padding="22"
+                    Margin="0,8">
+                <Border.Shadow>
+                    <Shadow Brush="#22000000" Offset="0,4" Radius="10" Opacity="0.25" />
+                </Border.Shadow>
+
+                <Label x:Name="PreguntaLabel"
+                       FontAttributes="Bold"
+                       FontSize="22"
+                       HorizontalTextAlignment="Center"
+                       TextColor="{StaticResource TintaOscura}" />
+            </Border>
+
+            <Button x:Name="Respuesta1" Style="{StaticResource LetreroBoton}"
+                    BackgroundColor="#2E86AB" Clicked="Respuesta_Clicked" />
+            <Button x:Name="Respuesta2" Style="{StaticResource LetreroBoton}"
+                    BackgroundColor="{StaticResource MusgoVerde}" Clicked="Respuesta_Clicked" />
+            <Button x:Name="Respuesta3" Style="{StaticResource LetreroBoton}"
+                    BackgroundColor="{StaticResource Ambar}" Clicked="Respuesta_Clicked" />
+
+            <Label x:Name="ResultadoLabel"
+                   FontAttributes="Bold"
+                   FontSize="21"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center" />
+
+            <Button x:Name="SiguienteButton"
+                    Text="Siguiente"
+                    Style="{StaticResource LetreroBoton}"
+                    BackgroundColor="{StaticResource SelvaProfunda}"
+                    IsVisible="False"
+                    Clicked="Siguiente_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

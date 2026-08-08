@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Complementario3Alda.MainPage">
+
+    <StackLayout Margin="20" Spacing="15" VerticalOptions="Center">
+        <Label Text="PROMEDIO DE CALIFICACIONES"
+               FontSize="Title"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="#9C27B0"/>
+
+        <Label Text="Ingresa las 5 calificaciones:" FontSize="Medium"/>
+
+        <Entry x:Name="Cal1" Placeholder="Calificación 1" Keyboard="Numeric" MaxLength="5"/>
+        <Entry x:Name="Cal2" Placeholder="Calificación 2" Keyboard="Numeric" MaxLength="5"/>
+        <Entry x:Name="Cal3" Placeholder="Calificación 3" Keyboard="Numeric" MaxLength="5"/>
+        <Entry x:Name="Cal4" Placeholder="Calificación 4" Keyboard="Numeric" MaxLength="5"/>
+        <Entry x:Name="Cal5" Placeholder="Calificación 5" Keyboard="Numeric" MaxLength="5"/>
+
+        <Button Text="Calcular Promedio" 
+                BackgroundColor="#9C27B0"
+                TextColor="White"
+                CornerRadius="10"
+                Clicked="OnCalcularClicked"/>
+
+        <Label x:Name="ResultLabel" 
+               Text="Promedio"
+               FontSize="Large"
+               TextColor="#333333"
+               HorizontalOptions="Center"/>
+
+        <Label x:Name="EstadoLabel" 
+               Text=""
+               FontSize="Large"
+               HorizontalOptions="Center"/>
+    </StackLayout>
+
+</ContentPage>

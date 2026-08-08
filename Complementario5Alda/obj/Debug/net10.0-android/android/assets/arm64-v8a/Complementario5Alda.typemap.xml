@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Complementario5Alda" mvid="e8c430a3352e4d3bbc3891a814eb5f52">
+  <java-to-managed>
+    <entry java-name="crc64c7afa31a29fa25a7/MainActivity" managed-name="Complementario5Alda.MainActivity, Complementario5Alda" managed-type-token-id="33554442" />
+    <entry java-name="crc64c7afa31a29fa25a7/MainApplication" managed-name="Complementario5Alda.MainApplication, Complementario5Alda" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64c7afa31a29fa25a7/MainActivity" managed-name="Complementario5Alda.MainActivity, Complementario5Alda" managed-type-token-id="33554442" />
+    <entry java-name="crc64c7afa31a29fa25a7/MainApplication" managed-name="Complementario5Alda.MainApplication, Complementario5Alda" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

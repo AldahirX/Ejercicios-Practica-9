@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 9\\exploradores\\juegopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|solutionrelative:juegopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 9\\exploradores\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 9\\exploradores\\juegopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|solutionrelative:juegopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 9\\exploradores\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 9\\exploradores\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 9\\exploradores\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A65ACB8-ECBA-49FB-8B74-76DB418B8609}|Exploradores.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JuegoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\JuegoPage.xaml.cs",
+              "RelativeDocumentMoniker": "JuegoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\JuegoPage.xaml.cs",
+              "RelativeToolTip": "JuegoPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T15:33:44.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JuegoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\JuegoPage.xaml",
+              "RelativeDocumentMoniker": "JuegoPage.xaml",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\JuegoPage.xaml",
+              "RelativeToolTip": "JuegoPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-07T15:33:22.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-07T13:53:12.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T13:53:20.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-07T13:54:06.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 9\\Exploradores\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-07T13:56:47.217Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

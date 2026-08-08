@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Complementario4Alda.MainPage">
+
+    <StackLayout Margin="20" Spacing="25" VerticalOptions="Center">
+        <Label Text="CUADRADO Y CUBO"
+               FontSize="Title"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="#00BCD4"/>
+
+        <Label Text="Ingresa un número entero positivo:" FontSize="Large"/>
+
+        <Entry x:Name="NumeroInput" 
+               Placeholder="Número entero positivo" 
+               Keyboard="Numeric" 
+               MaxLength="10"/>
+
+        <Button Text="Calcular" 
+                BackgroundColor="#00BCD4"
+                TextColor="White"
+                CornerRadius="10"
+                Clicked="OnCalcularClicked"/>
+
+        <Label x:Name="ResultLabel" 
+               Text="Resultado"
+               FontSize="Large"
+               TextColor="Lime"
+               HorizontalOptions="Center"/>
+
+        <Label x:Name="DetalleLabel" 
+               Text=""
+               FontSize="Large"
+               TextColor="Gold"
+               HorizontalOptions="Center"/>
+    </StackLayout>
+
+</ContentPage>
